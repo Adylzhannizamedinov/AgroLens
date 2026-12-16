@@ -1,0 +1,33 @@
+# Android Studio
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+**/build/
+
+# Local configuration
+local.properties
+
+# Signing keys - never upload
+*.jks
+*.keystore
+keystore.properties
+
+# Build artifacts
+*.apk
+*.aab
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# Other
+.DS_Store
+captures/
+
+# Kotlin local cache
+.kotlin/
+# Generated release outputs
+app/release/
+.kotlin/
